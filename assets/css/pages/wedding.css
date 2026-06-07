@@ -1,0 +1,397 @@
+.centered-headings h1,
+.centered-headings h2,
+.centered-headings h3,
+.centered-headings h4,
+.centered-headings h5,
+.centered-headings h6{
+  text-align:center;
+}
+.wedding-page .site-header{
+  position:fixed;
+  top:0;
+  left:0;
+  right:0;
+  z-index:45;
+  background:var(--header-frost-bg);
+  backdrop-filter:blur(4px);
+  opacity:0;
+  transform:translateY(-14px);
+  pointer-events:none;
+  transition:opacity 0.24s ease, transform 0.24s ease;
+}
+.wedding-page.has-scrolled .site-header{
+  opacity:1;
+  transform:translateY(0);
+  pointer-events:auto;
+}
+.wedding-page main.container{
+  padding-top:96px;
+}
+.wedding-hero{
+  width:100vw;
+  height:100vh;
+  height:100svh;
+  margin:0 calc(50% - 50vw);
+  overflow:hidden;
+  position:relative;
+}
+.wedding-hero picture{
+  position:relative;
+  z-index:0;
+}
+.wedding-hero::after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+  height:18vh;
+  background:linear-gradient(to bottom, transparent, var(--bg));
+  pointer-events:none;
+  z-index:1;
+}
+.wedding-hero-image{
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:cover;
+}
+.wedding-page.is-wide .wedding-hero picture{
+  display:block;
+  width:100%;
+  height:100%;
+}
+.wedding-page.is-wide .wedding-hero-image{
+  object-fit:contain;
+  object-position:center top;
+}
+.hero-scroll-cue{
+  position:absolute;
+  left:50%;
+  bottom:24px;
+  transform:translateX(-50%);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  width:70px;
+  height:70px;
+  gap:2px;
+  background:var(--hero-cue-bg);
+  border-radius:50%;
+  backdrop-filter:blur(5px);
+  color:var(--fg);
+  text-shadow:0 1px 3px var(--hero-shadow);
+  pointer-events:none;
+  opacity:0.92;
+  transition:opacity 0.45s ease, transform 0.45s ease;
+  z-index:2;
+}
+.hero-scroll-cue.is-hidden{
+  opacity:0;
+  transform:translate(-50%, 8px);
+}
+.hero-scroll-text{
+  font-size:16px;
+  letter-spacing:0.08em;
+}
+.hero-scroll-arrow{
+  font-size:24px;
+  line-height:1;
+  animation:hero-scroll-bounce 1.4s ease-in-out infinite;
+}
+@keyframes hero-scroll-bounce{
+  0%, 100%{transform:translateY(0);}
+  50%{transform:translateY(6px);}
+}
+.reveal-on-scroll{
+  opacity:0;
+  transform:translateY(18px);
+  transition:opacity 0.55s ease, transform 0.55s ease;
+}
+.reveal-on-scroll.is-visible{
+  opacity:1;
+  transform:translateY(0);
+}
+.family-line{
+  white-space:nowrap;
+  line-height:1.2;
+}
+.calendar{
+  margin:16px auto 24px;
+  max-width:360px;
+  border:0;
+  border-radius:12px;
+  background:var(--bg);
+  padding:12px;
+}
+.calendar-head{
+  text-align:center;
+  margin-bottom:8px;
+}
+.calendar-title{
+  font-weight:600;
+  font-size:20px;
+}
+.calendar-grid{
+  display:grid;
+  grid-template-columns:repeat(7, minmax(0, 1fr));
+  gap:4px;
+}
+.calendar-cell{
+  text-align:center;
+  padding:6px 0;
+  border-radius:6px;
+  font-size:20px;
+  color:var(--fg);
+}
+.calendar-label{
+  color:var(--fg);
+  font-weight:600;
+}
+.calendar-cell.is-sunday{
+  color:var(--calendar-sunday);
+}
+.calendar-cell.is-saturday{
+  color:var(--calendar-saturday);
+}
+.calendar-cell.is-empty{
+  background:transparent;
+}
+.calendar-cell.is-highlight{
+  background:var(--calendar-highlight);
+  color:var(--fg);
+  font-weight:700;
+}
+.calendar-time-inline{
+  display:block;
+  font-size:12px;
+  margin-top:4px;
+  font-weight:600;
+}
+.directions{
+  max-width:760px;
+  margin:8px auto 16px;
+}
+.directions-card{
+  border:1px solid var(--chip);
+  border-radius:12px;
+  padding:16px;
+  background:var(--chip);
+}
+.directions-row{
+  display:grid;
+  grid-template-columns:90px 1fr;
+  gap:12px;
+  padding:8px 0;
+  border-bottom:1px dashed var(--border-dark);
+}
+.directions-row:last-child{
+  border-bottom:0;
+}
+.directions-label{
+  text-align:left;
+  font-weight:700;
+}
+.directions-value{
+  text-align:left;
+}
+.directions-list{
+  margin:0;
+  padding-left:18px;
+  text-align:left;
+}
+.directions-list li{
+  margin:4px 0;
+}
+.bgm-controls{
+  position:fixed;
+  right:16px;
+  bottom:16px;
+  z-index:20;
+}
+.bgm-toggle{
+  padding:8px 10px;
+  border:0;
+  border-radius:999px;
+  background:var(--accent-soft);
+  color:var(--fg);
+  font-size:12px;
+  cursor:pointer;
+}
+.petals{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  overflow:hidden;
+  z-index:10;
+}
+.petal{
+  position:absolute;
+  top:-10vh;
+  width:12px;
+  height:18px;
+  background:var(--petal-bg);
+  border-radius:60% 40% 60% 40%;
+  box-shadow:0 2px 6px var(--petal-shadow);
+  animation:petal-fall 3.2s ease-in forwards;
+}
+.petal::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:var(--petal-overlay);
+  border-radius:inherit;
+  transform:rotate(25deg);
+  opacity:0.8;
+}
+@keyframes petal-fall{
+  0%{transform:translateY(0) rotate(0deg); opacity:0;}
+  10%{opacity:1;}
+  100%{transform:translateY(120vh) rotate(260deg); opacity:0;}
+}
+@media (max-width: 700px){
+  .directions-row{
+    grid-template-columns:1fr;
+    gap:6px;
+  }
+}
+
+/* Wedding feed-style photo grid */
+.photo-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill, minmax(120px, 1fr));
+  gap:2px;
+  margin:24px auto 8px;
+  max-width:900px;
+  position:relative;
+  overflow:hidden;
+  transition:max-height 0.24s ease;
+}
+.photo-grid.is-collapsed{
+  will-change:max-height;
+}
+.photo-grid.is-collapsed::after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+  height:56px;
+  background:linear-gradient(to bottom, transparent 0%, var(--bg) 80%);
+  pointer-events:none;
+}
+.photo-thumb{
+  padding:0;
+  border:0;
+  background:transparent;
+  cursor:pointer;
+  aspect-ratio:1 / 1;
+  overflow:hidden;
+}
+.photo-thumb img{
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:cover;
+  border:0;
+  border-radius:0;
+}
+.photo-grid-more{
+  margin:8px auto 16px;
+  display:block;
+  padding:7px 12px;
+  border:1px solid var(--line);
+  border-radius:999px;
+  background:var(--bg);
+  color:var(--fg);
+  font-size:13px;
+  cursor:pointer;
+}
+.section-divider{
+  width:min(520px, 88%);
+  height:1px;
+  margin:28px auto;
+  border:0;
+  background:linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--section-divider) 50%,
+    transparent 100%
+  );
+}
+
+/* Wedding photo viewer */
+.wedding-viewer{
+  position:fixed;
+  inset:0;
+  background:var(--overlay);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:16px;
+  z-index:35;
+}
+.wedding-viewer.is-open{display:flex;}
+.wedding-viewer-card{
+  position:relative;
+  width:min(92vw, 900px);
+  max-height:90vh;
+}
+.wedding-viewer-image{
+  width:100%;
+  max-height:88vh;
+  object-fit:contain;
+  display:block;
+  border-radius:10px;
+}
+.wedding-viewer-close{
+  position:absolute;
+  top:8px;
+  right:8px;
+  width:36px;
+  height:36px;
+  border-radius:50%;
+  border:1px solid var(--border-dark);
+  background:var(--surface-dark);
+  color:var(--bg);
+  font-size:20px;
+  cursor:pointer;
+}
+.wedding-viewer-nav{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  width:34px;
+  height:34px;
+  border:0;
+  border-radius:999px;
+  background:transparent;
+  color:var(--bg);
+  font-size:24px;
+  line-height:1;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.wedding-viewer-prev{left:8px;}
+.wedding-viewer-next{right:8px;}
+.wedding-viewer-nav:disabled{
+  opacity:0.35;
+  cursor:default;
+}
+
+@media (max-width: 900px){
+  .photo-grid{grid-template-columns:repeat(3, minmax(0, 1fr));}
+}
+@media (max-width: 600px){
+  .photo-grid{grid-template-columns:repeat(3, minmax(0, 1fr));}
+}
+@media (prefers-reduced-motion: reduce){
+  .reveal-on-scroll{
+    opacity:1;
+    transform:none;
+    transition:none;
+  }
+}

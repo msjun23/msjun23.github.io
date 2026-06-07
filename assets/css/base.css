@@ -1,0 +1,71 @@
+:root{
+  /* Base */
+  --bg:#faf6ee;
+  --fg:#1f1b17;
+  --muted:#6f675e;
+  --line:#dddddd;
+  --surface:#ffffff;
+  --surface-dark:#0e1116;
+
+  /* Accent */
+  --accent:#ff8484;
+  --accent-soft:#ff9d9dd4;
+  --chip:#fff0d2;
+  --chip-strong:#fdd688;
+
+  /* Border / Overlay */
+  --border-dark:#1b2230;
+  --overlay:#000000a6;
+  --overlay-soft:#00000059;
+  --section-divider:#00000024;
+
+  /* Header / Hero */
+  --header-frost-bg:#faf6eed1;
+  --hero-shadow:#000000b3;
+  --hero-cue-bg:#ffb0b0a2;
+
+  /* Calendar */
+  --calendar-sunday:#d84a4a;
+  --calendar-saturday:#636363;
+  --calendar-highlight:#ff9d9dd4;
+
+  /* Effects */
+  --petal-bg:#ffd2e0d9;
+  --petal-shadow:#0000001f;
+  --petal-overlay:#ffebf4e6;
+  --viewer-nav-bg:#ffffffd9;
+  --toast-bg:#141414e6;
+
+  /* External map brand colors */
+  --map-naver:#03c75a;
+  --map-kakao:#fee500;
+  --map-tmap:#30acff;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font:16px/1.5 "Gowun Batang", "Noto Serif KR", serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:880px;margin:0 auto;padding:24px}
+header h1{margin:0 0 0 0}
+.site-header{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:16px;
+}
+.site-nav{
+  display:flex;
+  gap:12px;
+  justify-content:flex-end;
+  flex-wrap:wrap;
+  margin-top:6px;
+}
+.nav-link{
+  font-size:20px;
+  color:var(--fg);
+  opacity:0.9;
+}
+.nav-link:hover{opacity:1;text-decoration:none;}
+footer{opacity:.75}
+code{background:var(--bg);border:1px solid var(--bg);border-radius:4px;padding:.1em .3em}
+.no-scroll{overflow:hidden}

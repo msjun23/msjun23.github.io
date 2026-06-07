@@ -1,4 +1,155 @@
----
-layout: home
-author_profile: true
----
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="SJ & AY wedding invitation" />
+    <title>SJ & AY Wedding</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./assets/css/base.css" />
+    <link rel="stylesheet" href="./assets/css/components.css" />
+    <link rel="stylesheet" href="./assets/css/pages/wedding.css" />
+  </head>
+  <body class="wedding-page">
+    <section class="wedding-hero" aria-label="intro image" data-wedding-hero>
+      <picture>
+        <source media="(min-aspect-ratio: 16/10)" srcset="./assets/images/main/260301_03747.jpg" />
+        <img
+          class="wedding-hero-image"
+          data-wedding-hero-image
+          src="./assets/images/main/260301_03747.jpg"
+          alt="wedding intro"
+        />
+      </picture>
+      <div class="hero-scroll-cue" aria-hidden="true">
+        <span class="hero-scroll-text">Scroll</span>
+        <span class="hero-scroll-arrow">⌄</span>
+      </div>
+    </section>
+
+    <header class="container site-header">
+      <h1><a class="home-link" href="./">SJ & AY</a></h1>
+    </header>
+
+    <main class="container">
+      <div class="petals" aria-hidden="true"></div>
+      <audio id="bgm-audio" preload="none">
+        <source src="./assets/bgm/Wave.mp3" type="audio/mpeg" />
+      </audio>
+      <div class="bgm-controls">
+        <button class="bgm-toggle" type="button" data-bgm-toggle aria-pressed="false">음악 켜기</button>
+      </div>
+
+      <section class="centered-headings">
+        <h1 class="reveal-on-scroll">일시:<br />10월 31일 오후 3시</h1>
+        <h1 class="reveal-on-scroll">장소:<br />상록아트홀 그랜드볼룸</h1>
+        <h3 class="reveal-on-scroll">축결혼.</h3>
+
+        <div class="section-divider reveal-on-scroll" aria-hidden="true"></div>
+
+        <div class="calendar reveal-on-scroll" id="wedding-calendar" data-date="2026-10-31" data-time="15:00">
+          <div class="calendar-head">
+            <span class="calendar-title">Wedding date</span>
+          </div>
+          <div class="calendar-grid"></div>
+        </div>
+
+        <div class="section-divider reveal-on-scroll" aria-hidden="true"></div>
+
+        <h1 class="reveal-on-scroll family-line" data-fit-oneline>문도환 · 김경아 의 장남 문석준</h1>
+        <h1 class="reveal-on-scroll family-line" data-fit-oneline>최병진 · 노현희 의 장녀 최아연</h1>
+
+        <img
+          class="centered-image reveal-on-scroll"
+          src="./assets/images/main/260301_00227.jpg"
+          alt="wedding main photo"
+          width="400"
+        />
+
+        <div class="photo-grid reveal-on-scroll" aria-label="photo grid">
+          <button class="photo-thumb" type="button" data-wedding-photo><img src="./assets/images/main/260301_02837.jpg" data-src="./assets/images/main/260301_02837.jpg" alt="wedding photo 1" loading="lazy" /></button>
+          <button class="photo-thumb" type="button" data-wedding-photo><img src="./assets/images/main/260301_00154.jpg" data-src="./assets/images/main/260301_00154.jpg" alt="wedding photo 2" loading="lazy" /></button>
+          <button class="photo-thumb" type="button" data-wedding-photo><img src="./assets/images/main/260301_00227.jpg" data-src="./assets/images/main/260301_00227.jpg" alt="wedding photo 3" loading="lazy" /></button>
+          <button class="photo-thumb" type="button" data-wedding-photo><img src="./assets/images/main/260301_01929.jpg" data-src="./assets/images/main/260301_01929.jpg" alt="wedding photo 4" loading="lazy" /></button>
+          <button class="photo-thumb" type="button" data-wedding-photo><img src="./assets/images/main/260301_01458.jpg" data-src="./assets/images/main/260301_01458.jpg" alt="wedding photo 5" loading="lazy" /></button>
+          <button class="photo-thumb" type="button" data-wedding-photo><img src="./assets/images/main/260301_03087.jpg" data-src="./assets/images/main/260301_03087.jpg" alt="wedding photo 6" loading="lazy" /></button>
+          <button class="photo-thumb" type="button" data-wedding-photo><img src="./assets/images/main/260301_03155.jpg" data-src="./assets/images/main/260301_03155.jpg" alt="wedding photo 7" loading="lazy" /></button>
+          <button class="photo-thumb" type="button" data-wedding-photo><img src="./assets/images/main/260301_04392.jpg" data-src="./assets/images/main/260301_04392.jpg" alt="wedding photo 8" loading="lazy" /></button>
+          <button class="photo-thumb" type="button" data-wedding-photo><img src="./assets/images/main/260301_03459.jpg" data-src="./assets/images/main/260301_03459.jpg" alt="wedding photo 9" loading="lazy" /></button>
+          <button class="photo-thumb" type="button" data-wedding-photo><img src="./assets/images/main/260301_03589.jpg" data-src="./assets/images/main/260301_03589.jpg" alt="wedding photo 10" loading="lazy" /></button>
+          <button class="photo-thumb" type="button" data-wedding-photo><img src="./assets/images/main/260301_03747.jpg" data-src="./assets/images/main/260301_03747.jpg" alt="wedding photo 11" loading="lazy" /></button>
+          <button class="photo-thumb" type="button" data-wedding-photo><img src="./assets/images/main/260301_03968.jpg" data-src="./assets/images/main/260301_03968.jpg" alt="wedding photo 12" loading="lazy" /></button>
+          <button class="photo-thumb" type="button" data-wedding-photo><img src="./assets/images/main/260301_04607.jpg" data-src="./assets/images/main/260301_04607.jpg" alt="wedding photo 13" loading="lazy" /></button>
+          <button class="photo-thumb" type="button" data-wedding-photo><img src="./assets/images/main/260301_06492.jpg" data-src="./assets/images/main/260301_06492.jpg" alt="wedding photo 14" loading="lazy" /></button>
+          <button class="photo-thumb" type="button" data-wedding-photo><img src="./assets/images/main/260301_05904.jpg" data-src="./assets/images/main/260301_05904.jpg" alt="wedding photo 15" loading="lazy" /></button>
+          <button class="photo-thumb" type="button" data-wedding-photo><img src="./assets/images/main/260301_06857.jpg" data-src="./assets/images/main/260301_06857.jpg" alt="wedding photo 16" loading="lazy" /></button>
+          <button class="photo-thumb" type="button" data-wedding-photo><img src="./assets/images/main/260301_06734.jpg" data-src="./assets/images/main/260301_06734.jpg" alt="wedding photo 17" loading="lazy" /></button>
+          <button class="photo-thumb" type="button" data-wedding-photo><img src="./assets/images/main/260301_07510.jpg" data-src="./assets/images/main/260301_07510.jpg" alt="wedding photo 18" loading="lazy" /></button>
+          <button class="photo-thumb" type="button" data-wedding-photo><img src="./assets/images/main/260301_07449.jpg" data-src="./assets/images/main/260301_07449.jpg" alt="wedding photo 19" loading="lazy" /></button>
+          <button class="photo-thumb" type="button" data-wedding-photo><img src="./assets/images/main/260301_08606.jpg" data-src="./assets/images/main/260301_08606.jpg" alt="wedding photo 20" loading="lazy" /></button>
+        </div>
+        <button class="photo-grid-more reveal-on-scroll" type="button" data-photo-grid-more hidden>더보기</button>
+
+        <div class="section-divider reveal-on-scroll" aria-hidden="true"></div>
+
+        <h1 class="reveal-on-scroll">오시는 길</h1>
+        <img
+          class="centered-image click-to-zoom reveal-on-scroll"
+          src="./assets/images/map_sah.png"
+          alt="wedding map"
+          width="400"
+          data-full="./assets/images/map_sah.png"
+          role="button"
+          tabindex="0"
+        />
+        <div class="map-links reveal-on-scroll">
+          <a class="map-link" href="https://naver.me/xrSQIbea" target="_blank" rel="noopener"><span class="map-icon map-icon--naver" aria-hidden="true">N</span><span class="map-text">네이버지도</span></a>
+          <a class="map-link" href="https://place.map.kakao.com/2009675378" target="_blank" rel="noopener"><span class="map-icon map-icon--kakao" aria-hidden="true">K</span><span class="map-text">카카오맵</span></a>
+          <a class="map-link" href="https://tmap.life/85fbd1a4" target="_blank" rel="noopener"><span class="map-icon map-icon--tmap" aria-hidden="true">T</span><span class="map-text">티맵</span></a>
+        </div>
+        <section class="directions reveal-on-scroll" aria-label="오시는 길">
+          <div class="directions-card">
+            <div class="directions-row"><span class="directions-label">주소</span><span class="directions-value">서울특별시 강남구 언주로 508 (역삼동 701번지)</span></div>
+            <div class="directions-row"><span class="directions-label">전화</span><span class="directions-value">02-564-5757</span></div>
+            <div class="directions-row">
+              <span class="directions-label">교통안내</span>
+              <ul class="directions-list">
+                <li><b>지하철 및 셔틀버스 이용시</b><br />2호선, 수인분당선 선릉역 5번 출구 도보 5분<br />셔틀버스: 선릉역 5번 출구에서 운행</li>
+                <li><b>일반 버스 이용시</b><br />KT 강남지사 하차: 141, 242, 361<br />한국기술센터, 상록회관 하차: 146, 341, 360, 740</li>
+                <li><b>자동차 이용시</b><br />내비게이션에 서울상록회관 또는 서울시 강남구 언주로 508 입력</li>
+              </ul>
+            </div>
+            <div class="directions-row"><span class="directions-label">주차안내</span><span class="directions-value">동시 950대 주차 가능</span></div>
+          </div>
+        </section>
+
+        <div class="section-divider reveal-on-scroll" aria-hidden="true"></div>
+        <h1 class="reveal-on-scroll">마음 전하실 곳</h1>
+        <p class="reveal-on-scroll">계좌 정보는 초대장을 통해 개별 안내드립니다.</p>
+      </section>
+
+      <div class="lightbox" aria-hidden="true">
+        <div class="lightbox-content" role="dialog" aria-modal="true" aria-label="image preview">
+          <button class="lightbox-close" type="button" aria-label="close">×</button>
+          <img class="lightbox-image" src="" alt="expanded preview" />
+        </div>
+      </div>
+
+      <div class="wedding-viewer" data-wedding-viewer aria-hidden="true">
+        <div class="wedding-viewer-card" role="dialog" aria-modal="true" aria-label="웨딩 사진 보기">
+          <button class="wedding-viewer-nav wedding-viewer-prev" type="button" data-wedding-prev aria-label="이전">‹</button>
+          <button class="wedding-viewer-nav wedding-viewer-next" type="button" data-wedding-next aria-label="다음">›</button>
+          <button class="wedding-viewer-close" type="button" data-wedding-close aria-label="닫기">×</button>
+          <img class="wedding-viewer-image" src="" alt="wedding photo" data-wedding-viewer-image />
+        </div>
+      </div>
+    </main>
+
+    <footer class="container"><small>SJ & AY Wedding</small></footer>
+    <script src="./assets/js/base.js" defer></script>
+    <script src="./assets/js/components/lightbox.js" defer></script>
+    <script src="./assets/js/pages/wedding.js" defer></script>
+  </body>
+</html>
